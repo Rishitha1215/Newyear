@@ -1,0 +1,108 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  height: 100vh;
+  overflow: hidden;
+  background: #000;
+  color: #fff;
+}
+
+/* Animated Gradient Background */
+.background {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(270deg, #ff512f, #dd2476, #1fa2ff);
+  background-size: 600% 600%;
+  animation: gradientMove 12s ease infinite;
+  z-index: -1;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Center Content */
+.container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 10px #fff; }
+  to { text-shadow: 0 0 30px gold; }
+}
+
+.subtitle {
+  margin: 15px 0 40px;
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+/* Countdown */
+.countdown {
+  display: flex;
+  gap: 20px;
+}
+
+.countdown div {
+  background: rgba(255,255,255,0.15);
+  padding: 20px;
+  border-radius: 12px;
+  min-width: 100px;
+  backdrop-filter: blur(8px);
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+.countdown span {
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+.countdown small {
+  display: block;
+  font-size: 0.8rem;
+  opacity: 0.8;
+}
+
+/* Button */
+.celebrate-btn {
+  margin-top: 40px;
+  padding: 14px 40px;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  background: linear-gradient(45deg, gold, orange);
+  color: #000;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.celebrate-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px gold;
+}
